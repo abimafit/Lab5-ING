@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> LABORATORIO # 5 </title>
+    <style>
+        /* ====== RESET BÁSICO ====== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f9f9f9;
+            padding: 20px 20px 20px 250px; /* espacio para el sidebar */
+        }
+
+        /* ====== HEADER ====== */
+        header {
+            background: linear-gradient(135deg, #4a90e2, #0078d7);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            letter-spacing: 2px;
+        }
+
+        /* ====== CONTENEDOR GENERAL ====== */
+        div {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* ====== TITULOS ====== */
+        h1 {
+            font-size: 1.8rem;
+            margin: 20px 0 10px;
+            color: #222;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin: 15px 0 10px;
+            color: #0056b3;
+            border-left: 4px solid #0056b3;
+            padding-left: 8px;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            margin: 12px 0 8px;
+            color: #333;
+            font-style: italic;
+        }
+
+        /* ====== PÁRRAFOS ====== */
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* ====== LISTAS ====== */
+        ul {
+            margin: 10px 0 20px 20px;
+            padding-left: 15px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        ul li b {
+            color: #0078d7;
+        }
+
+        /* ====== IMÁGENES ====== */
+        img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 8px;
+            max-width: 100%;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* ====== ESPACIADOS ====== */
+        br {
+            display: block;
+            margin: 10px 0;
+        }
+
+        /* ====== SIDEBAR (ÍNDICE) ====== */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 220px;
+            height: 100%;
+            background: #0078d7;
+            color: white;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        nav h2 {
+            color: white;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            border-left: none;
+            padding-left: 0;
+        }
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 10px 0;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffdd57;
+        }
+
+        /* ====== RESPONSIVE ====== */
+        @media (max-width: 768px) {
+            body {
+                padding: 20px;
+            }
+
+            nav {
+                position: relative;
+                width: 100%;
+                height: auto;
+                margin-bottom: 20px;
+                border-radius: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+     <!-- ====== SIDEBAR ====== -->
+    <nav>
+        <h2>📑 Índice</h2>
+        <ul>
+            <li><a href="#entorno">Entorno de desarrollo</a></li>
+            <li><a href="#introduccion">Introducción</a></li>
+            <li><a href="#negocio">Entendimiento del negocio</a></li>
+            <li><a href="#mejoramiento">Mejoramiento del proceso</a></li>
+            <li><a href="#modelo">Modelo del negocio</a></li>
+            <li><a href="#dominio">Modelo del dominio</a></li>
+            <li><a href="#casos">Casos de uso</a></li>
+            <li><a href="#objetos">Objetos del negocio</a></li>
+            <li><a href="#ejemplos">Ejemplos prácticos</a></li>
+            <li><a href="#sistema">Del negocio al sistema</a></li>
+        </ul>
+    </nav>
+    <header>   
+        <h1>LABORATORIO # 5</h1>
+    </header>
+    <div>
+        <h1 id="entorno"> Entorno de desarrollo del software</h1>
+        <h2 id="introduccion">Introducción</h2>
+        <p>El entorno de desarrollo del software (EDS) es el conjunto de herramientas, tecnologías, lenguajes de programación, metodologías y plataformas que permiten a los desarrolladores crear, probar y mantener aplicaciones. No se limita al hardware o software, sino que también incluye prácticas de trabajo, control de versiones, metodologías ágiles y comunicación con el cliente.</p>
+        <br>
+        <h2 id="negocio">Entendimiento del Negocio</h2>
+        <p>El entendimiento del negocio en la ingeniería de software es crucial porque permite a los ingenieros crear soluciones de software que realmente resuelven problemas empresariales, generan valor y contribuyen a los objetivos de la organización, en lugar de centrarse únicamente en la tecnología. Implica identificar y modelar los procesos de negocio, comprender el dominio de aplicación y asegurar que el software se alinee con la estrategia y las necesidades operativas de la empresa. </p>
+        <h3>¿Por qué es importante comprender el negocio?</h3>
+        <ul>
+            <li><b>Genera un impacto real:</b> El software tiene como propósito generar ingresos y beneficios para la empresa, no solo ser una solución tecnológica. </li>
+            <li><b>Identifica y resuelve problemas:</b> Las empresas crean software para solucionar problemas, por lo que es vital entender esos problemas para poder desarrollar la solución adecuada. </li>
+            <li><b>Se alinea con la estrategia:</b> El desarrollo de software debe ser estratégico, reconociéndolo como un agente de cambio dentro de la propia organización y de sus estrategias empresariales. </li>
+            <li><b>Crea valor para el cliente:</b> Permite entender el "value stream", es decir, la cadena de valor completa desde la solicitud de una idea hasta que el software está en manos del usuario final, aportando valor. </li>
+        </ul>
+        <h3>¿Cómo se puede lograr un buen entendimiento del negocio?</h3>
+        <ul>
+            <li><b>Modelado del negocio:</b> Consiste en identificar y representar los elementos clave que caracterizan el dominio de la aplicación, incluyendo procesos, recursos y funciones de la empresa. </li>
+            <li><b>Colaboración y comunicación:</b> Se fomenta la colaboración entre los equipos técnicos y las áreas de negocio para convertir los requisitos en software funcional. </li>
+            <li><b>Visión estratégica:</b> Unir el conocimiento de la dirección estratégica con la gestión de la ingeniería de software para crear un espacio donde convergen los objetivos del negocio y el desarrollo tecnológico. </li>
+        </ul>
+        <br>
+        <h2 id="mejoramiento">Mejoramiento del proceso actual</h2>
+        <p>El mejoramiento de procesos en ingeniería de software consiste en optimizar sistemáticamente los métodos y procedimientos de desarrollo de software para aumentar la calidad, la eficiencia y la productividad, reduciendo costos y tiempos de entrega. Las estrategias clave incluyen la adopción de metodologías ágiles, la automatización de pruebas y la integración continua, además de fomentar una cultura de mejora continua y el uso de herramientas adecuadas para alcanzar los objetivos del negocio. </p>
+        <h3>Estrategias y Métodos para la Mejora</h3>
+        <ul>
+            <li><b>Desarrollo Ágil:</b> Implementar metodologías ágiles permite entregas más rápidas y frecuentes, adaptándose mejor a las necesidades cambiantes del cliente y facilitando la retroalimentación. </li>
+            <li><b>Automatización de Pruebas:</b> Reducir los errores manuales y agilizar el control de calidad mediante pruebas automatizadas, lo que mejora la fiabilidad del software y reduce los tiempos de desarrollo. </li>
+            <li><b>Integración Continua (CI) y Entrega Continua (CD):</b> Mejorar la colaboración entre equipos de desarrollo y operaciones, permitiendo la integración y despliegue más frecuentes del código. </li>
+            <li><b>Optimización del Flujo de Trabajo:</b> Identificar y eliminar cuellos de botella en el proceso de desarrollo para que el trabajo fluya de manera más eficiente y se utilicen los recursos de forma óptima. </li>
+            <li><b>Gestión de la Calidad:</b> Implementar prácticas para identificar y corregir problemas en etapas tempranas del desarrollo, asegurando que el producto cumpla con los requisitos y expectativas del cliente. </li>
+        </ul>
+        <h3>Cómo Implementar el Mejoramiento</h3>
+        <ul>
+            <li><b>Alineación y Visión Clara:</b> Asegurarse de que la visión y los objetivos de mejora estén alineados con la estrategia general de la organización, desde la dirección hasta los equipos. </li>
+            <li><b>Cultura de Mejora Continua:</b> Fomentar un ambiente donde se valore la retroalimentación, se aprendan de los errores y se promueva un compromiso a largo plazo con la optimización de los procesos. </li>
+            <li><b>Capacitación Continua:</b> Proporcionar al personal la formación necesaria para adquirir nuevas habilidades y mantenerse actualizado con las mejores prácticas de la industria. </li>
+            <li><b>Empezar Pequeño:</b> Introducir los cambios de forma gradual, comenzando con un grupo o proyecto piloto para probar nuevas ideas antes de implementarlas a mayor escala. </li>
+        </ul>
+        <br><br>
+        <h1 id="modelo">El Modelo del Negocio</h1>
+        <p>El modelo del negocio es una representación formal de cómo funciona una organización y de qué manera el software puede apoyar sus procesos.</p>
+        <h2>Modelo del Dominio</h2>
+        <h3>Describe los conceptos clave del negocio y sus relaciones.</h3>
+        <ul>
+            <li>Se centra en identificar entidades principales (clientes, productos, pedidos, empleados, etc.).</li>
+            <li>Se representa mediante diagramas de clases UML o esquemas conceptuales.</li>
+        </ul>
+        <h3>Ejemplo:en un sistema de biblioteca, las entidades pueden ser Libro, Usuario, Préstamo, Devolución.</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ751PtOLRic7JO9XCYqQnS6tddPSjgaT82zw&s" alt="Modelo del Dominio" width="500">
+        <br><br>
+        <h2 id="casos">Modelo de Casos de Uso del Negocio</h2>
+        <h3>Muestra cómo los actores del negocio interactúan con los procesos.</h3>
+        <ul>
+            <li>Permite identificar qué hace cada usuario dentro del sistema.</li>
+            <li>Se representa con diagramas de casos de uso UML.</li>
+        </ul>
+        <h3>Ejemplo: en un sistema de ventas:</h3>
+        <ul>
+            <li><b>Actor:</b> Cliente → Caso de Uso: “Realizar pedido”.</li>
+            <li><b>Actor:</b> Empleado → Caso de Uso: “Registrar venta”.</li>
+        </ul>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5dl2I5yz9yew2wyBVktJzzbhKh8RgO0KsfQ&s" alt="Modelo de Casos de Uso del Negocio" width="500">
+        <br><br>
+        <h2 id="objetos">Modelo de Objetos del Negocio</h2>
+        <h3>Define objetos y reglas de negocio.</h3>
+        <ul>
+            <li>Detalla cómo se comportan las entidades.</li>
+            <li>Incluye atributos y operaciones relevantes para el negocio.</li>
+        </ul>
+        <h3>Ejemplo: en una universidad:</h3>
+        <ul>
+            <li><b>Objeto:</b> Estudiante → Atributos: nombre, matrícula, carrera → Operaciones: inscribirse, cancelar asignatura.</li>
+        </ul>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTlfhVZK2TlQrAW3Q7cOJvj3sGzrzvm8PgsQ&s" alt="Modelo de Objetos del Negocio" width="500">
+        <br><br>
+        <h2 id="ejemplos">Representación de un Modelo de Negocio</h2>
+        <h3>Un modelo de negocio puede representarse con:</h3>
+        <ul>
+            <li><b>Diagramas UML</b> (clases, casos de uso, secuencia).</li>
+            <li><b>Tablas de procesos.</b></li>
+            <li><b>Mapas de flujo de trabajo.</b></li>
+        </ul>
+        <h3>Ejemplo:En un restaurante:</h3>
+        <ul>
+            <li>Cliente → “Hacer pedido”.</li>
+            <li>Mesero → “Registrar orden”.</li>
+            <li>Cocina → “Preparar comida”.</li>
+            <li>Caja → “Cobrar”.</li>
+        </ul>
+        <img src="data:image/jpeg;base64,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" alt="Representación de un Modelo de Negocio" width="500">
+        <br><br>
+        <h2 id="sistema">Pasando del Modelo del Negocio al Modelo del Sistema</h2>
+        <h3>Una vez entendido el negocio:</h3>
+        <ol>
+            <li>Se identifican requerimientos del sistema.</li>
+            <li>Se traduce el modelo del negocio en un modelo del sistema.</li>
+            <ul>
+                <li><b>Ejemplo:</b> Pedido en el negocio → Clase Pedido en el sistema.</li>
+                <li><b>Caso de Uso</b> “Realizar Pedido” → Pantalla en la aplicación para registrar pedidos.</li>
+            </ul>
+        </ol>
+        <img src="data:image/jpeg;base64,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" alt="Modelo del Negocio al Modelo del Sistema" style="width:70%;"><br><br>
+    </div>
+</body>
+</html>
